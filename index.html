@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ATSUKO KARASAWA - 撮影・編集サポート</title>
+    <title>ATSUKO KARASAWA - 企業・店舗向けInstagram撮影・投稿制作</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts -->
@@ -99,6 +99,155 @@
         .delay-400 { transition-delay: 0.4s; }
         .delay-500 { transition-delay: 0.5s; }
     </style>
+<style>/* 撮影・制作・講座の案内 */
+:root{--chestnut:#895747;--cinnamon:#99594b;--rose:#faf0eb;--line:#e8d9d0;--ink:#514440;--note:#786560;--book:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;--number:"Cormorant Garamond",Baskerville,"Times New Roman",serif;--plain:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
+body{font-family:var(--book);}
+#top{padding-top:3.5rem;padding-bottom:2rem}
+#top p{margin-bottom:22px;}
+.k-links{width:100%;max-width:342px;margin:26px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-block:1px solid var(--line);position:relative}
+.k-links a{position:relative;display:flex;align-items:center;justify-content:center;gap:7px;min-height:49px;font-size:13px;color:var(--ink);font-weight:500;transition:color .2s}
+.k-links a:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.k-links a:nth-child(odd)::before{position:absolute;right:0;content:"";width:1px;height:42%;background:var(--line)}
+.k-links a:hover{color:var(--cinnamon)}
+.k-links svg{width:15px;height:15px;color:var(--cinnamon);stroke-width:1.45}
+.k-services{padding:68px 16px 28px;text-align:center;scroll-margin-top:2px;position:relative;z-index:1;color:var(--ink);background:#fcfaf8}
+.k-services.k-beige {background:#f8f1eb}
+.k-heading{margin:0 auto 30px;max-width:360px;}
+.k-heading .k-en{font:600 18px var(--number);letter-spacing:.21em;color:var(--cinnamon)}
+.k-en:after{content:"";display:block;width:25px;height:1px;background:#d49a89;margin:12px auto 15px;}
+.k-heading h2{font:600 20px/1.65 var(--book);letter-spacing:.055em}
+.k-heading p{font:400 14px/1.95 var(--book);margin-top:13px;letter-spacing:.025em;}
+.k-stack{max-width:354px;margin:auto;display:grid;gap:22px;grid-template-columns:minmax(0,1fr);}
+.k-entry{padding:26px 24px 24px;background:#fff;border:1px solid #ebe1d8;box-shadow:0 2px 5px rgba(80,53,43,.035);border-radius:16px;position:relative;scroll-margin-top:20px;overflow-wrap:anywhere}
+.k-entry .k-tag{display:flex;align-items:center;justify-content:center;gap:7px;font:500 12px/1.7 var(--plain);color:var(--cinnamon);letter-spacing:.065em;margin-bottom:9px}
+.k-tag svg{height:17px;width:17px;stroke-width:1.55}
+.k-entry h3{font:600 18px/1.65 var(--book);letter-spacing:.03em;text-wrap:balance}
+.k-cost{display:flex;justify-content:center;align-items:baseline;gap:4px;margin-top:8px;color:var(--cinnamon);}
+.k-cost strong{font:600 32px/1.2 var(--number);letter-spacing:.025em;font-variant-numeric:lining-nums}
+.k-cost small{font:500 13px var(--book);color:var(--ink)}
+.k-time{color:var(--note);font:400 13px/1.65 var(--plain);margin-top:6px}
+.k-body{text-align:left;margin:18px 0 19px;padding-top:16px;border-top:1px solid var(--line);font:400 14px/1.9 var(--book);line-break:strict;letter-spacing:.018em}
+.k-entry details{margin:0 0 18px;border-block:1px solid var(--line);text-align:left}
+.k-entry summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:47px;gap:9px;font-size:13.5px;font-weight:500;color:#864d43;}
+.k-entry details ul{font:400 13px/1.8 var(--plain);padding:0 0 13px 1.25em;list-style:disc;}
+.k-entry details li+li{margin-top:5px;}
+.k-entry details li::marker{color:#c88a76}
+.k-ask{box-sizing:border-box;width:100%;max-width:266px;min-height:46px;padding:10px 7px;border-radius:30px;background:#965848;color:white;text-align:center;font:500 13.5px/1.6 var(--plain);letter-spacing:.055em;transition:background-color .2s}
+.k-ask:hover{background:#794435}
+.k-endnote{font:400 12.5px/1.85 var(--plain);color:var(--note);margin:18px auto 0;max-width:340px;text-align:center;text-wrap:pretty}
+.k-jump{font-size:13px;color:#884b3d;display:inline-flex;gap:9px;align-items:center;padding:10px 0;border-bottom:1px solid #c99987}
+.k-jump svg{width:15px;height:15px}
+.k-flow{color:var(--note);font:400 12px/1.8 var(--plain);margin:12px auto 0;max-width:300px}
+#formModal input,#formModal select,#formModal textarea{font-size:16px;}
+#entryPlan{appearance:auto;padding-left:9px;}
+#menuBtn:focus-visible,.k-links a:focus-visible,.k-entry summary:focus-visible,button:focus-visible{outline:2px solid var(--chestnut);outline-offset:4px}
+#top>button[onclick],#formModal button[type=submit]{background-color:#965848}
+#top>button[onclick]:hover,#formModal button[type=submit]:hover{background:#794435}
+@media(max-width:365px){#top{padding-inline:18px}.k-links a{font-size:12px}.k-heading h2{font-size:18px}.k-heading p{font-size:13px}.k-entry h3{font-size:16px}.k-entry{padding-inline:18px}.k-body{font-size:13.5px}}
+@media(prefers-reduced-motion:reduce){html.scroll-smooth{scroll-behavior:auto}.reveal{transition:none;transform:none;opacity:1;}}
+@media print{.reveal{opacity:1;transform:none}.k-entry{break-inside:avoid}#mobileMenu,#menuBtn,#formModal{display:none}}
+#formModal.hidden{display:none}
+#formModal :is(input,textarea,select){min-width:0}
+#menu3 summary,#menu3 .text-brand-main{color:var(--cinnamon)}
+#menu3 button,#contact button[onclick]{background:#965848;}
+#menu3{scroll-margin-top:18px}
+#menu3 .content-text{line-break:strict}
+#menu3>div:nth-last-child(1){padding:0}
+#top h1{font-family:var(--number);font-size:clamp(19px,6.1vw,24px)}
+#top>a,.text-brand-light{color:#796962}
+#top>.reveal:first-of-type{margin-bottom:20px}
+#top{padding-top:4.75rem}
+#top p{font-size:clamp(13px,3.8vw,14.5px)}
+.k-stack .k-body{font-family:var(--book)}
+#menu-section button[onclick]{background-color:#965848}
+@media(max-width:365px){#top>button[onclick],#contact button[onclick]{padding-inline:18px}#contact>div:nth-child(2){padding-inline:20px}#formModal>div:nth-child(2)>div{padding-inline:15px}#top .k-links a{gap:4px}}
+#formModal :is(input,textarea)::placeholder{color:#887b74;opacity:1}
+#formModal select{padding-right:3px}
+@media(max-width:365px){#formModal>div:nth-child(2)>div{padding-inline:15px}}
+#case-03{scroll-margin-top:22px;line-break:strict}
+#case-03 h3{line-height:1.8}
+#case-03 figcaption{margin-top:15px;font:400 12.5px/1.7 var(--plain);color:var(--note)}
+#case-03 figcaption span{font-size:11.5px}
+#case-03 .reel-outcome{margin-top:18px;font:500 14px/1.9 var(--book);color:var(--cinnamon);letter-spacing:.02em}
+#case-03 .reel-role{margin-top:13px;font:400 12.5px/1.8 var(--book);color:var(--ink)}
+@media(max-width:365px){#case-03{padding-inline:14px}#case-03 h3{font-size:14px}#case-03 .reel-outcome{font-size:13px;letter-spacing:0}#case-03 .reel-role{font-size:12px}}
+/* 企業・店舗向けの案内 */
+#top{padding:0 24px 16px}
+#top #menuBtn{right:17px;top:10px}
+#top #mobileMenu{right:18px;top:59px;max-height:calc(100dvh - 80px)}
+#mobileMenu a[href="#business"]{color:var(--chestnut);font-weight:600}
+#mobileMenu a[href="#contact"]{background:var(--chestnut)}
+.k-signature{display:flex;width:100%;align-items:center;height:64px}
+.k-signature a{display:inline-flex;align-items:center;gap:9px;font:600 16px/1.3 var(--number);letter-spacing:.135em;color:var(--ink);min-height:44px}
+.k-signature svg{width:15px;height:15px;stroke-width:1.45;color:var(--note)}
+.k-cover{width:100%;max-width:392px}
+#top .k-audience{font:500 13px/1.65 var(--plain);letter-spacing:.09em;color:var(--cinnamon);margin:26px 0 10px}
+#top h1{font:600 clamp(21px,5.9vw,25px)/1.65 var(--book);letter-spacing:.055em;text-align:center;line-break:strict}
+#top h1 span{font:600 1.34em/1 var(--number);letter-spacing:0;color:var(--cinnamon);margin:0 .05em;font-variant-numeric:lining-nums}
+#top h1 small{font:500 .6em var(--book);letter-spacing:.05em;display:inline-block;margin:0 .62em;vertical-align:.16em}
+#top .k-intro{font:400 14px/1.95 var(--book);letter-spacing:.025em;color:var(--ink);margin:13px 0 22px}
+#top .k-primary{width:100%;max-width:280px;background:#965848;color:white;border-radius:28px;display:flex;align-items:center;justify-content:center;font:500 14px/1.6 var(--plain);letter-spacing:.06em;min-height:51px}
+#top .k-primary:hover{background:#794435}
+#top button.k-enquire,#top button.k-enquire:hover{display:inline-flex;align-items:center;gap:8px;min-height:46px;margin-top:4px;background:none;color:var(--chestnut);font:500 13px var(--plain);letter-spacing:.035em}
+#top button.k-enquire:hover{text-decoration:underline;text-underline-offset:4px}
+.k-enquire svg{width:16px;height:16px;stroke-width:1.55}
+#business{padding-top:32px;padding-bottom:40px}
+#business .k-heading{margin-bottom:24px}
+#business .k-links{margin-top:36px}
+#business .k-ask{font-weight:500}
+#business .k-tag{font-size:12.5px;letter-spacing:.02em}
+#business .k-endnote{line-break:strict}
+#menu-section .whitespace-nowrap:not(button){white-space:normal}
+#menu-section{padding-top:48px}
+#menu-other{padding-top:28px}
+#contact .k-contact-business{font:500 14px/1.5 var(--plain);display:inline-flex;color:var(--chestnut);min-height:44px;align-items:center;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:365px){
+  #top{padding-inline:18px}
+  .k-signature a{font-size:14px;letter-spacing:.1em}
+  #top .k-audience{font-size:12px;margin-top:22px}
+  #top .k-intro{font-size:13px;letter-spacing:.01em}
+  #top h1{letter-spacing:.02em}
+  #business .k-tag{font-size:12px}
+  #business .k-links a{font-size:12px;gap:4px}
+  #business .k-endnote{font-size:12px}
+}
+.k-cost .k-tax{font:400 11.5px/1.5 var(--plain);letter-spacing:.01em;color:var(--note)}
+.k-cost{gap:2px;flex-wrap:wrap}
+.k-estimate{margin-top:10px;font:500 20px/1.65 var(--book);color:var(--cinnamon);letter-spacing:.055em}
+#business .k-heading p{font:400 13.5px/1.9 var(--book);color:var(--ink);letter-spacing:.012em}
+#business .k-meeting{margin:12px 0 0;font:500 12.5px/1.7 var(--plain);color:var(--chestnut)}
+#business .k-time{font-size:13.5px;color:var(--ink)}
+.k-heading{line-break:strict}
+.k-output{margin-top:13px;padding:10px 4px;background:#fbf4ef;border-radius:9px;font:500 14px/1.8 var(--book);color:var(--chestnut)}
+.k-output small{display:block;font:400 11px/1.7 var(--plain);letter-spacing:.07em;color:var(--note)}
+.k-output+.k-body{margin-top:14px;padding-top:0;border:0}
+.k-note{font:400 12.5px/1.8 var(--plain);color:var(--note);text-align:left;line-break:strict;margin:-5px 0 18px}
+.k-note+details{margin-top:14px}
+#menu-section .k-entry h3{font-size:17px}
+#menu-section .k-entry{scroll-margin-top:12px}
+#menu-section .k-stack{row-gap:22px}
+#menu-section .k-output{font-size:13.5px}
+#production .k-ask,#menu-section .k-ask{letter-spacing:.02em;font-size:13px}
+#menu3 .k-tax{font:400 11.5px var(--plain);color:var(--note)}
+#menu-other .k-incl{color:var(--note);font:400 12px var(--plain);margin-top:8px}
+@media(max-width:365px){
+ #menu-section .k-entry h3{font-size:15.5px}
+ #menu-section .k-output{font-size:12.5px}
+ #business .k-heading p,#production .k-heading p{font-size:12.5px}
+ #production .k-tag{font-size:11.5px;letter-spacing:0}
+ #menu-section .k-ask,#production .k-ask{font-size:12.5px;letter-spacing:0}
+}
+
+#pr-video .k-pr-scope{font:500 13px/1.7 var(--plain);margin-top:7px;color:var(--chestnut);letter-spacing:.03em}
+#pr-video .k-note{margin-bottom:18px}
+#group-photo .k-people{font:500 13px/1.7 var(--plain);color:var(--chestnut);background:#fbf4ef;border-radius:10px;padding:12px 6px;margin-top:16px;line-break:strict}
+#group-photo .k-groups{display:flex;gap:8px;justify-content:space-evenly;margin:6px 0 5px;color:var(--ink);font-weight:500}
+#group-photo .k-groups span{white-space:nowrap}
+#group-photo .k-people small{font-size:11.5px;color:var(--note)}
+#group-photo .k-body{border:0;padding-top:0}
+@media(max-width:365px){#group-photo .k-people{font-size:12px}#group-photo .k-people small{font-size:11px}#menu-section #menu2 .k-output{font-size:12px}}
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="text-brand-text font-serif antialiased selection:bg-brand-main selection:text-white relative">
 
@@ -106,60 +255,51 @@
 
     <!-- 冒頭：アイボリー -->
     <header class="pt-16 pb-12 px-8 text-center flex flex-col items-center relative z-10 bg-brand-bg" id="top">
-        <button id="menuBtn" class="absolute top-6 right-6 p-2 text-brand-text hover:text-brand-main transition-colors focus:outline-none z-50">
+        <button id="menuBtn" aria-label="メニュー" aria-controls="mobileMenu" aria-expanded="false" class="absolute top-6 right-6 p-2 text-brand-text hover:text-brand-main transition-colors focus:outline-none z-50">
             <i data-lucide="menu" id="icon-menu" class="w-7 h-7 stroke-[1.5]"></i>
             <i data-lucide="x" id="icon-close" class="w-7 h-7 hidden stroke-[1.5]"></i>
         </button>
 
         <div id="menuOverlay" class="fixed inset-0 z-40 hidden"></div>
 
-        <div id="mobileMenu" class="absolute top-16 right-6 w-[260px] max-h-[85vh] overflow-y-auto bg-brand-bg/95 backdrop-blur-md rounded-2xl shadow-xl z-50 border border-brand-section p-5 opacity-0 scale-95 pointer-events-none origin-top-right transition-all duration-300 text-left">
+        <div id="mobileMenu" inert class="absolute top-16 right-6 w-[260px] max-h-[85vh] overflow-y-auto bg-brand-bg/95 backdrop-blur-md rounded-2xl shadow-xl z-50 border border-brand-section p-5 opacity-0 scale-95 pointer-events-none origin-top-right transition-all duration-300 text-left">
             <nav class="flex flex-col gap-4 text-[14px] tracking-wide text-brand-text font-medium">
-                <a href="#worries" class="menu-link hover:text-brand-main transition-colors">FOR YOU</a>
+<a class="menu-link hover:text-brand-main" href="#business">撮影と投稿制作のセット</a>
+<a class="menu-link hover:text-brand-main" href="#cases">サポート事例</a>
+<a class="menu-link hover:text-brand-main" href="#production">動画編集</a>
+<a class="menu-link hover:text-brand-main" href="#lessons">撮影・編集講座</a>
+<a class="menu-link hover:text-brand-main" href="#menu-section">単発撮影</a>
+                <div class="pl-3 flex flex-col gap-3 border-l-2 border-brand-yellow text-[13px]">
+                    <a href="#menu4" class="menu-link hover:text-brand-main transition-colors">・ レンタルルームでの写真撮影</a>
+                    <a href="#menu2" class="menu-link hover:text-brand-main transition-colors">・ リール用の動画撮影</a>
+                    <a href="#menu1" class="menu-link hover:text-brand-main transition-colors">・ iPhoneでの写真撮影</a>
+                </div>
+                <a href="#flow-section" class="menu-link hover:text-brand-main transition-colors">単発撮影の流れ</a>
+                <div class="w-full h-[1px] bg-brand-section"></div>
+                <a href="#worries" class="menu-link hover:text-brand-main transition-colors">撮影のお悩み</a>
                 <a href="#concept" class="menu-link hover:text-brand-main transition-colors">大切にしていること</a>
                 <a href="#reasons" class="menu-link hover:text-brand-main transition-colors">選ばれる理由</a>
-                <a href="#cases" class="menu-link hover:text-brand-main transition-colors">サポート事例</a>
-                
-                <div class="w-full h-[1px] bg-brand-section"></div>
-                
-                <a href="#menu-section" class="menu-link text-brand-main hover:opacity-70 transition-opacity">撮影メニュー</a>
-                <div class="pl-3 flex flex-col gap-3 border-l-2 border-brand-yellow text-[13px]">
-                    <a href="#menu1" class="menu-link hover:text-brand-main transition-colors">・ iPhone写真素材撮影</a>
-                    <a href="#menu2" class="menu-link hover:text-brand-main transition-colors">・ iPhone動画素材撮影</a>
-                    <a href="#menu3" class="menu-link hover:text-brand-main transition-colors">・ iPhone撮り方レッスン</a>
-                    <a href="#menu4" class="menu-link hover:text-brand-main transition-colors">・ スタジオ撮影</a>
-                </div>
-                <a href="#flow-section" class="menu-link hover:text-brand-main transition-colors">ご依頼からの流れ</a>
-                <a href="#menu-other" class="menu-link text-brand-main hover:opacity-70 transition-opacity">その他メニュー</a>
+                <a href="#menu-other" class="menu-link text-brand-main hover:opacity-70 transition-opacity">リールの継続サポート</a>
 
                 <div class="w-full h-[1px] bg-brand-section"></div>
 
-                <a href="#contact" class="menu-link block mt-2 px-4 py-3 bg-brand-main text-white text-center rounded-full text-[13px] hover:bg-brand-main/90 transition-colors shadow-sm whitespace-nowrap font-medium font-sans">お申し込み</a>
+                <a href="#contact" class="menu-link block mt-2 px-4 py-3 bg-brand-main text-white text-center rounded-full text-[13px] hover:bg-brand-main/90 transition-colors shadow-sm whitespace-nowrap font-medium font-sans">ご相談・お申し込み</a>
             </nav>
         </div>
-
-        <div class="relative z-10 mb-8 mt-0 w-full max-w-[340px] reveal">
-            <!-- 余白が出ないようにアスペクト比指定とobject-containを削除 -->
-            <img src="profile01.jpg" alt="プロフィール画像" class="w-full h-auto rounded-[12px] shadow-sm" onerror="this.src='https://placehold.co/340x227/ecf5f1/82b899?text=Profile+Image'">
+        <div class="k-signature">
+            <a href="https://www.instagram.com/kara_photo.douga/" target="_blank" rel="noopener noreferrer" aria-label="ATSUKO KARASAWA のInstagram">
+                ATSUKO KARASAWA <i data-lucide="instagram"></i>
+            </a>
         </div>
+        <div class="k-cover">
+            <img src="profile01.jpg" alt="店先に立つピンクのドレスの女性" class="w-full h-auto rounded-[12px]">
+        </div>
+        <p class="k-audience">企業・店舗のInstagramに</p>
+        <h1>一度の撮影で<br>リール<span>4</span>本<small>または</small>投稿<span>5</span>本</h1>
+        <p class="k-intro">商品やサービスの魅力が伝わる投稿を<br>撮影から編集までまとめてお作りします</p>
+        <a href="#business" class="k-primary">撮影と投稿制作のセットを見る</a>
+        <button type="button" class="k-enquire" onclick="openFormWithPlan('撮影と投稿制作のご相談')"><i data-lucide="mail"></i>プランを決めずに相談する</button>
 
-        <h1 class="font-en text-[24px] tracking-[0.15em] mb-2 text-brand-text font-semibold relative z-10 reveal delay-100">
-            ATSUKO KARASAWA
-        </h1>
-        <a href="https://www.instagram.com/kara_photo.douga/" target="_blank" rel="noopener noreferrer" class="font-en text-[14px] tracking-wider text-brand-light hover:text-brand-main transition-colors mb-6 relative z-10 flex items-center justify-center gap-1.5 font-medium reveal delay-200">
-            <i data-lucide="instagram" class="w-3.5 h-3.5 stroke-[1.5]"></i>
-            @kara_photo.douga
-        </a>
-        
-        <p class="text-[14.5px] leading-[2.2] tracking-wider font-medium relative z-10 mb-8 text-center reveal delay-300">
-            <span class="ib">SNSで使いやすい</span><br>
-            <span class="ib">写真・動画素材の撮影と 編集サポート</span>
-        </p>
-        
-        <button onclick="openFormWithPlan('')" class="relative z-10 flex items-center justify-center gap-2 bg-brand-main text-white px-10 py-4 rounded-full text-[14px] tracking-widest hover:bg-opacity-90 transition-all shadow-sm font-medium font-sans whitespace-nowrap reveal delay-400">
-            <i data-lucide="mail" class="w-4 h-4 shrink-0"></i>
-            <span>お申し込み</span>
-        </button>
     </header>
 
     <!-- 波A (アイボリーからベージュへ) -->
@@ -168,7 +308,433 @@
             <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
         </svg>
     </div>
+<section class="k-services k-beige" id="business">
+<div class="k-heading"><div class="k-en">BUSINESS</div><h2>撮影と投稿制作のセット</h2><p>企業・店舗・個人事業主の方へ<br>事前に投稿のテーマと撮影内容を決めます</p></div>
+<div class="k-stack">
+<article class="k-entry" id="reels-4">
+<div class="k-tag"><i data-lucide="clapperboard"></i>動画で商品や接客を伝えたい方へ</div>
+<h3>撮影＋リール4本</h3>
+<p class="k-cost"><strong>165,000</strong><small>円</small><span class="k-tax">（税込）</span></p>
+<p class="k-meeting">事前打ち合わせ1回込み</p>
+<p class="k-time">撮影3時間以内 ／ 1本15〜30秒</p>
 
+
+
+<p class="k-body">飲食店なら、仕込みの手元、看板メニュー、接客、店内の様子。ひとつずつ主役を変えて、4本のリールに仕上げます。</p>
+
+
+<button type="button" class="k-ask" onclick="openFormWithPlan('撮影3時間以内＋リール4本')">リール4本の制作を相談する</button>
+</article>
+<article class="k-entry" id="posts-5">
+<div class="k-tag"><i data-lucide="gallery-horizontal-end"></i>複数のテーマをまとめて撮りたい方へ</div>
+<h3>撮影＋投稿5本</h3>
+<p class="k-cost"><strong>165,000</strong><small>円</small><span class="k-tax">（税込）</span></p>
+<p class="k-meeting">事前打ち合わせ1回込み</p>
+<p class="k-time">撮影2時間以内</p>
+
+
+
+<p class="k-body">商品の特徴や使い方、よくあるご質問など、テーマごとに5本の投稿を作ります。投稿の形式は事前のお打ち合わせで決めます。</p>
+
+
+<button type="button" class="k-ask" onclick="openFormWithPlan('撮影2時間以内＋投稿5本')">投稿5本の制作を相談する</button>
+</article>
+
+</div>
+<p class="k-endnote">打ち合わせの時間は撮影時間に含みません。</p>
+<nav class="k-links" aria-label="料金メニュー"><a href="#cases"><i data-lucide="gallery-horizontal-end"></i>サポート事例</a><a href="#production"><i data-lucide="clapperboard"></i>動画編集</a><a href="#lessons"><i data-lucide="book-open"></i>撮影・編集講座</a><a href="#menu-section"><i data-lucide="camera"></i>単発撮影</a></nav>
+</section>
+    <!-- 波B (ベージュからアイボリーへ) -->
+    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-bg -mt-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-section scale-x-[-1]">
+            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
+        </svg>
+    </div>
+    <!-- WORKS：アイボリー -->
+    <section id="cases" class="py-20 px-4 bg-brand-bg scroll-mt-8 relative z-10">
+        <div class="text-center mb-14 relative z-10 reveal">
+            <h2 class="font-en text-[18px] tracking-[0.2em] text-brand-main mb-2 font-semibold">WORKS</h2>
+            <div class="w-6 h-[1px] bg-brand-main/50 mx-auto mb-4"></div>
+            <p class="text-[15px] font-medium tracking-wider text-brand-text">サポート事例</p>
+        </div>
+
+        <div class="space-y-10 relative z-10 max-w-[400px] mx-auto">
+            <!-- カードは白 -->
+            <div class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border flex flex-col items-center reveal">
+                <div class="mb-4 text-center">
+                    <span class="font-en text-[13px] font-semibold tracking-widest text-brand-main block mb-1">CASE 01: Lesson</span>
+                    <h3 class="text-[15px] font-medium tracking-wide text-brand-text">
+                        <span class="ib">ちょっとの工夫でここまで変わる</span>
+                    </h3>
+                </div>
+                <div class="mb-5 w-full">
+                    <img src="before-after.png" alt="iPhone撮影のBefore/After" class="w-full h-auto rounded-[12px]" onerror="this.src='https://placehold.co/400x300/F8F1EB/D49A89?text=Before/After'">
+                </div>
+                <div class="content-text text-brand-text text-center space-y-4">
+                    <p class="font-medium text-[14px] leading-[1.7] text-brand-main">
+                        <span class="ib">いつものカフェタイムも</span>
+                        <span class="ib">特別な一枚に</span>
+                    </p>
+                    <p>
+                        <span class="ib">ストーリーズで使いやすい余白の作り方や</span>
+                        <span class="ib">明るさ・角度を変えるだけで</span>
+                        <span class="ib">スマホで撮る日常がドラマチックに変わります</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border flex flex-col items-center reveal">
+                <div class="mb-4 text-center">
+                    <span class="font-en text-[13px] font-semibold tracking-widest text-brand-main block mb-1">CASE 02: Studio</span>
+                    <h3 class="text-[15px] font-medium tracking-wide text-brand-text">
+                        <span class="ib">フォロワー5.3万人</span>
+                        <span class="ib">パン職人むぎさんの</span><br>
+                        <span class="ib">ランディングページの写真を撮影</span>
+                    </h3>
+                </div>
+                <div class="mb-5 w-full">
+                    <img src="studio-example.png" alt="パン職人むぎさんのランディングページに使われた写真の事例" class="w-full h-auto rounded-[12px]" onerror="this.src='https://placehold.co/400x300/F8F1EB/D49A89?text=Studio+Example'">
+                </div>
+                <div class="content-text text-brand-text text-center">
+                    <p>
+                        <span class="ib">文字を入れやすい余白や構図を考えて撮るため</span>
+                        <span class="ib">日々の投稿やストーリーズにもご活用いただいています</span><br>
+                        <span class="text-[12px] font-sans">2026年12月時点</span>
+                    </p>
+                </div>
+            </div>
+
+            <article id="case-03" class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border text-center reveal">
+                <div class="mb-4">
+                    <span class="font-en text-[13px] font-semibold tracking-widest text-brand-main block mb-1">CASE 03: Reel</span>
+                    <h3 class="text-[15px] font-medium tracking-wide text-brand-text">
+                        発酵の手仕事を伝えるリールから<br>オンライン講座へ
+                    </h3>
+                </div>
+                <figure>
+                    <img src="reel-202612.png" width="1320" height="841" class="w-full h-auto" alt="ダラスから日本の発酵食を発信するInstagramのプロフィール。第1期のオンライン講座は2027年2月から4月までの3か月間">
+                    <figcaption>フォロワー数は603人から8,612人に<br><span>2026年12月時点</span></figcaption>
+                </figure>
+                <p class="reel-outcome">アメリカ国内外からお問い合わせが届き<br>2027年2月に第1期を開講予定です</p>
+                <p class="reel-role">リールの台本添削と動画編集を担当しました</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- 波A (アイボリーからベージュへ) -->
+    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-section -mt-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-bg">
+            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
+        </svg>
+    </div>
+<section class="k-services k-beige" id="production">
+<div class="k-heading"><div class="k-en">MOVIE</div><h2>動画編集</h2><p>写真や動画はお客様にご用意いただきます。<br>用途に合わせて編集します。</p></div>
+<div class="k-stack">
+<article class="k-entry" id="pr-video">
+<div class="k-tag"><i data-lucide="film"></i>伝える内容から相談したい方へ</div>
+<h3>商品・サービスのPR動画</h3>
+<p class="k-cost"><strong>27,500</strong><small>円〜</small><span class="k-tax">（税込）</span></p>
+
+<p class="k-time">縦型1本 ／ 15〜30秒</p>
+<p class="k-pr-scope">構成・台本作成・編集込み</p>
+
+
+<p class="k-body">誰に何を伝えたいかを伺い、見せる順番と画面に入れる言葉を考えます。お預かりした写真や動画を使い、商品やサービスを紹介する1本に仕上げます。</p>
+<p class="k-note">撮影は含みません。素材の量や編集内容に応じて事前にお見積もりします。</p>
+<details><summary>料金に含まれる内容<span class="accordion-icon" aria-hidden="true"></span></summary><ul><li>ご紹介する商品やサービスについてのヒアリング</li><li>見せる順番の設計と短い台本の作成</li><li>映像のカット、写真の配置、テロップの挿入</li></ul></details>
+<button type="button" class="k-ask" onclick="openFormWithPlan('商品・サービスのPR動画')">PR動画について相談する</button>
+</article>
+<article class="k-entry" id="monitor-video">
+<div class="k-tag"><i data-lucide="monitor-play"></i>ホテル・店舗・イベント会場向け</div>
+<h3>店頭・館内のご案内動画</h3>
+<p class="k-estimate">個別お見積もり</p>
+
+<p class="k-time">施設のモニターに合わせて編集</p>
+
+
+
+<p class="k-body">音の出ないモニターでも内容が伝わるように、文字の大きさや表示時間を調整します。ご希望に応じて最後にQRコードを表示します。</p>
+<p class="k-note">画面の向きや動画の長さ、納品形式を確認して料金をご案内します。</p>
+
+<button type="button" class="k-ask" onclick="openFormWithPlan('店頭・館内のご案内動画')">ご案内動画の見積もりを相談する</button>
+</article>
+
+</div>
+<p class="k-endnote">撮影もご希望の方はご相談ください。</p>
+
+</section>
+    <!-- 波B (ベージュからアイボリーへ) -->
+    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-bg -mt-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-section scale-x-[-1]">
+            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
+        </svg>
+    </div>
+<section class="k-services" id="lessons">
+<div class="k-heading"><div class="k-en">LESSONS</div><h2>撮影・編集を学ぶ</h2><p>いつものスマホで<br>次の投稿を自分で作れるように</p></div>
+<div class="k-stack">
+<article class="k-entry" id="group-photo">
+<div class="k-tag"><i data-lucide="users-round"></i>少人数で一緒に練習したい方へ</div>
+<h3>スマホ撮影グループ講座</h3>
+<p class="k-cost"><strong>44,000</strong><small>円</small><span class="k-tax">（税込）</span></p>
+
+<p class="k-time">約2時間 ／ 1グループ3名まで</p>
+
+<div class="k-people"><p>4名からは1名につき＋11,000円（税込）</p><p class="k-groups"><span>4名　55,000円</span><span>5名　66,000円</span></p><small>6名以上は時間と内容をご相談ください。</small></div>
+
+<p class="k-body">同じ商品でも、光の向きや背景で印象は変わります。みんなで撮り比べながら、投稿用の写真とリールに使える動画の撮り方を練習します。</p>
+
+<details><summary>講座で練習すること<span class="accordion-icon" aria-hidden="true"></span></summary><ul><li>自然光を使って商品や人を撮る</li><li>ストーリーズに文字を入れる余白をつくる</li><li>リールでつながるように全体と手元を撮る</li></ul></details>
+<button type="button" class="k-ask" onclick="openFormWithPlan('スマホ撮影グループ講座')">グループ講座を相談する</button>
+</article>
+<article class="k-entry" id="edit-lesson">
+<div class="k-tag"><i data-lucide="scissors"></i>マンツーマン</div>
+<h3>リール編集レッスン</h3>
+<p class="k-cost"><strong>22,000</strong><small>円</small><span class="k-tax">（税込）</span></p>
+
+<p class="k-time">お一人 ／ 約2時間</p>
+
+
+
+<p class="k-body">撮ったままの動画を使って、1本のリールを一緒に編集します。次からご自身で進められるよう、実際に手を動かしながら練習します。</p>
+
+<details><summary>レッスンで練習すること<span class="accordion-icon" aria-hidden="true"></span></summary><ul><li>使うシーンを選んで順番を決める</li><li>不要な部分をカットしてテンポを整える</li><li>テロップと音楽を入れて動画を保存する</li></ul></details>
+<button type="button" class="k-ask" onclick="openFormWithPlan('リール編集レッスン（個別）')">編集レッスンを相談する</button>
+</article>
+            <div id="menu3" class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border scroll-mt-12 flex flex-col items-center reveal">
+                <div class="mb-5 pb-5 border-b border-brand-border text-center w-full">
+                    <h3 class="text-[16px] font-medium text-brand-text leading-[1.5] mb-3">iPhone撮り方実践レッスン</h3>
+                    <p class="font-en text-[26px] text-brand-main font-semibold tracking-wide">22,000<span class="text-[12px] text-brand-text ml-0.5 font-serif font-medium">円</span><span class="k-tax">（税込）</span></p>
+                    <p class="text-[12px] text-brand-light mt-1 font-sans">所要時間 約2時間</p>
+                </div>
+                <div class="content-text mb-6 text-brand-text text-center space-y-4">
+                    <p>
+                        <span class="ib">ご自身で使いやすい写真が撮れるよう</span>
+                        <span class="ib">一緒に撮りながらお伝えする</span>
+                        <span class="ib">実践レッスンです</span>
+                    </p>
+                    <p>
+                        <span class="ib">角度や余白の整え方から</span>
+                        <span class="ib">写真アプリでの明るさ・色味調整まで</span>
+                        <span class="ib">あなたの発信内容に合わせて確認します</span>
+                    </p>
+                </div>
+                
+                <details class="group mb-6 border-t border-brand-border w-full">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer text-[14px] text-brand-main py-4 px-2">
+                        <span class="tracking-wide">レッスンに含まれる内容</span>
+                        <span class="accordion-icon text-brand-main leading-none"></span>
+                    </summary>
+                    <div class="content-text pb-4 text-[13px] text-brand-text flex flex-col items-center">
+                        <ul class="space-y-2 inline-block text-left w-full max-w-[240px]">
+                            <li class="list-item-custom">実践形式での写真撮影レッスン</li>
+                            <li class="list-item-custom">角度や余白の整え方のアドバイス</li>
+                            <li class="list-item-custom">明るさ・色味調整レクチャー</li>
+                        </ul>
+                        <div class="mt-4 p-3 bg-brand-section rounded-lg text-[12px] text-brand-light font-sans text-center w-full">
+                            <p>※写真納品・リール編集は含まれません</p>
+                            <p>※Androidは基本操作レクチャー対象外</p>
+                        </div>
+                    </div>
+                </details>
+
+                <div class="px-4 w-full max-w-[280px]">
+                    <button onclick="openFormWithPlan('iPhone撮り方レッスン')" class="w-full bg-brand-main text-white py-3.5 rounded-full text-[13px] tracking-widest font-medium font-sans hover:bg-opacity-90 transition-colors shadow-sm whitespace-nowrap">
+                        写真レッスンを相談する
+                    </button>
+                </div>
+            </div>
+</div>
+<p class="k-endnote">継続レッスンもお気軽にご相談ください。</p>
+
+</section>
+    <!-- 波A (アイボリーからベージュへ) -->
+    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-section -mt-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-bg">
+            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
+        </svg>
+    </div>
+<section class="k-services k-beige" id="menu-section">
+<div class="k-heading"><div class="k-en">SHOOTING</div><h2>単発撮影</h2><p>写真や動画だけを依頼したい方へ</p></div>
+<div class="k-stack">
+<article class="k-entry" id="menu4">
+<div class="k-tag"><i data-lucide="camera"></i>月1名限定</div>
+<h3>レンタルルームでの写真撮影</h3>
+<p class="k-cost"><strong>39,800</strong><small>円〜</small><span class="k-tax">（税込）</span></p>
+
+<p class="k-time">撮影 約2時間</p>
+
+
+<p class="k-output"><small>納品の目安</small>明るさや色味を整えた写真 約30枚</p>
+<p class="k-body">プロフィールやサービス紹介のページに使える写真を、カメラで撮影します。光や背景を整え、人物写真からお仕事中の様子まで、用途に合わせて撮り分けます。</p>
+<p class="k-note">レンタルルームの利用料は別途かかります。</p>
+<details><summary>撮影に含まれる内容<span class="accordion-icon" aria-hidden="true"></span></summary><ul><li>お部屋の光や背景に合わせた構図の調整</li><li>撮影した写真のセレクト</li><li>1枚ずつ明るさと色味を調整して納品</li></ul></details>
+<button type="button" class="k-ask" onclick="openFormWithPlan('レンタルルームでの写真撮影')">写真撮影を相談する</button>
+</article>
+<article class="k-entry" id="menu2">
+<div class="k-tag"><i data-lucide="video"></i>ご自身でリールを編集する方へ</div>
+<h3>リール用の動画撮影</h3>
+<p class="k-cost"><strong>39,800</strong><small>円〜</small><span class="k-tax">（税込）</span></p>
+
+<p class="k-time">撮影 約2時間</p>
+
+
+<p class="k-output"><small>納品の目安</small>動画 約30本（1本あたり7秒前後）</p>
+<p class="k-body">作業中の手元や接客の様子、お店全体の雰囲気をiPhoneで撮ります。編集しやすいように、同じシーンでも距離や角度を変えて撮り分け、動画を1本ずつお渡しします。</p>
+<p class="k-note">リールへの編集やテロップの挿入は含みません。</p>
+<details><summary>撮影に含まれる内容<span class="accordion-icon" aria-hidden="true"></span></summary><ul><li>投稿で伝えたいことや必要な場面を確認</li><li>手元のアップや全体がわかるカットを撮影</li><li>使いやすいカットを選び、個別の動画データで納品</li></ul></details>
+<button type="button" class="k-ask" onclick="openFormWithPlan('リール用の動画撮影')">動画撮影を相談する</button>
+</article>
+<article class="k-entry" id="menu1">
+<div class="k-tag"><i data-lucide="smartphone"></i>月2名限定</div>
+<h3>iPhoneでの写真撮影</h3>
+<p class="k-cost"><strong>16,500</strong><small>円</small><span class="k-tax">（税込）</span></p>
+
+<p class="k-time">撮影 約1時間</p>
+
+
+<p class="k-output"><small>納品の目安</small>明るさや色味を整えた写真 約20枚</p>
+<p class="k-body">投稿やストーリーズに使う日常の写真をiPhoneで撮ります。文字を入れやすいように余白や背景を整え、撮影した写真の中から選んでお渡しします。</p>
+
+<details><summary>撮影に含まれる内容<span class="accordion-icon" aria-hidden="true"></span></summary><ul><li>iPhoneでの写真撮影</li><li>余白や背景の調整</li><li>写真のセレクトとレタッチ</li></ul></details>
+<button type="button" class="k-ask" onclick="openFormWithPlan('iPhoneでの写真撮影')">iPhoneでの写真撮影を相談する</button>
+</article>
+
+</div>
+<p class="k-endnote">納品数は撮影内容により前後します。</p>
+
+</section>
+    <!-- 波B (ベージュからアイボリーへ) -->
+    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-bg -mt-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-section scale-x-[-1]">
+            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
+        </svg>
+    </div>
+    <!-- FLOW・撮影場所：アイボリー -->
+    <section id="flow-section" class="py-20 px-4 bg-brand-bg scroll-mt-8 relative z-10">
+        
+        <div id="flow-in-menu" class="mb-16">
+            <div class="text-center mb-14 reveal">
+                <h2 class="font-en text-[18px] tracking-[0.2em] text-brand-main mb-2 font-semibold">FLOW</h2>
+                <div class="w-6 h-[1px] bg-brand-main/50 mx-auto mb-4"></div>
+                <p class="text-[13px] text-brand-text">
+<span class="ib">写真・動画素材の撮影から納品まで</span>
+                </p>
+            </div>
+<p class="k-flow">投稿制作・動画編集・講座の日程は<br>ご相談の際にご案内します。</p>
+
+            <div class="max-w-[340px] mx-auto space-y-3">
+                <!-- Step 1 -->
+                <div class="flex items-center reveal">
+                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
+                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">01</span>
+                    </div>
+                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
+                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">お問い合わせ</h3>
+                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
+                            <span class="ib">下部フォームまたはDMよりご連絡ください</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center py-1 reveal">
+                    <i data-lucide="chevron-down" class="w-4 h-4 text-brand-light/30"></i>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex items-center reveal">
+                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
+                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">02</span>
+                    </div>
+                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
+                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">日程調整・ヒアリング</h3>
+                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
+                            <span class="block">候補日と場所をお知らせいただき</span>
+                            <span class="block">内容をすり合わせます</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex justify-center py-1 reveal">
+                    <i data-lucide="chevron-down" class="w-4 h-4 text-brand-light/30"></i>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex items-center reveal">
+                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
+                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">03</span>
+                    </div>
+                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
+                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">お支払い（事前決済）</h3>
+                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
+                            <span class="ib">指定口座へのお振込みをお願いいたします</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex justify-center py-1 reveal">
+                    <i data-lucide="chevron-down" class="w-4 h-4 text-brand-light/30"></i>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="flex items-center reveal">
+                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
+                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">04</span>
+                    </div>
+                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
+                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">撮影・レッスン当日</h3>
+                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
+                            <span class="ib">リラックスした雰囲気で楽しく進めます</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex justify-center py-1 reveal">
+                    <i data-lucide="chevron-down" class="w-4 h-4 text-brand-light/30"></i>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="flex items-center reveal">
+                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
+                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">05</span>
+                    </div>
+                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
+                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">データ納品</h3>
+                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
+                            <span class="block">編集後、ギガファイル便にてお渡しします</span>
+                            <span class="block">（約3日〜1週間）</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-[340px] mx-auto reveal">
+            <div class="bg-white rounded-[16px] p-6 border border-brand-border flex flex-col items-center text-center shadow-sm">
+                <h3 class="text-[15px] font-medium text-brand-main mb-4 flex items-center gap-2">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i>撮影・レッスンの場所について
+                </h3>
+                <div class="content-text text-[13px] text-brand-text space-y-3">
+                    <p>
+                        <span class="ib">場所はお客様にてご指定をお願いしております</span><br>
+                        <span class="ib text-[12px] text-brand-light">（カフェ、ご自宅、レンタルスペースなど）</span>
+                    </p>
+                    <div class="w-[80%] h-[1px] bg-brand-border mx-auto my-3"></div>
+                    <p>
+                        <span class="ib">福岡市内は交通費無料でお伺いいたします</span><br>
+                        <span class="ib text-[12px] font-sans text-brand-text/90 mt-2">※市外・県外の場合は<br>別途交通費をご相談させてください</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 波A (アイボリーからベージュへ) -->
+    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-section -mt-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-bg">
+            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
+        </svg>
+    </div>
     <!-- FOR YOU：ベージュ -->
     <section id="worries" class="py-16 px-6 bg-brand-section scroll-mt-8 relative z-10">
         <div class="text-center mb-10 relative z-10 reveal">
@@ -310,7 +876,7 @@
                 </div>
             </div>
 
-            <div class="w-10 h-[1px] bg-brand-bg mx-auto reveal"></div>
+            <div class="h-[1px]" aria-hidden="true"></div>
 
             <div class="flex flex-col items-center text-center reveal">
                 <span class="font-en text-[40px] text-brand-yellow font-semibold block mb-2 italic">02</span>
@@ -333,7 +899,7 @@
                 </div>
             </div>
 
-            <div class="w-10 h-[1px] bg-brand-bg mx-auto reveal"></div>
+            <div class="h-[1px]" aria-hidden="true"></div>
 
             <div class="flex flex-col items-center text-center reveal">
                 <span class="font-en text-[40px] text-brand-yellow font-semibold block mb-2 italic">03</span>
@@ -356,429 +922,11 @@
             </div>
         </div>
     </section>
-
-    <!-- 波B (ベージュからアイボリーへ) -->
-    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-bg -mt-1">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-section scale-x-[-1]">
-            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
-        </svg>
-    </div>
-
-    <!-- WORKS：アイボリー -->
-    <section id="cases" class="py-20 px-4 bg-brand-bg scroll-mt-8 relative z-10">
-        <div class="text-center mb-14 relative z-10 reveal">
-            <h2 class="font-en text-[18px] tracking-[0.2em] text-brand-main mb-2 font-semibold">WORKS</h2>
-            <div class="w-6 h-[1px] bg-brand-main/50 mx-auto mb-4"></div>
-            <p class="text-[15px] font-medium tracking-wider text-brand-text">サポート事例</p>
-        </div>
-
-        <div class="space-y-10 relative z-10 max-w-[400px] mx-auto">
-            <!-- カードは白 -->
-            <div class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border flex flex-col items-center reveal">
-                <div class="mb-4 text-center">
-                    <span class="font-en text-[13px] font-semibold tracking-widest text-brand-main block mb-1">CASE 01: Lesson</span>
-                    <h3 class="text-[15px] font-medium tracking-wide text-brand-text">
-                        <span class="ib">ちょっとの工夫でここまで変わる</span>
-                    </h3>
-                </div>
-                <div class="mb-5 w-full">
-                    <img src="before-after.png" alt="iPhone撮影のBefore/After" class="w-full h-auto rounded-[12px]" onerror="this.src='https://placehold.co/400x300/F8F1EB/D49A89?text=Before/After'">
-                </div>
-                <div class="content-text text-brand-text text-center space-y-4">
-                    <p class="font-medium text-[14px] leading-[1.7] text-brand-main">
-                        <span class="ib">いつものカフェタイムも</span>
-                        <span class="ib">特別な一枚に</span>
-                    </p>
-                    <p>
-                        <span class="ib">ストーリーズで使いやすい余白の作り方や</span>
-                        <span class="ib">明るさ・角度を変えるだけで</span>
-                        <span class="ib">スマホで撮る日常がドラマチックに変わります</span>
-                    </p>
-                </div>
-            </div>
-
-            <div class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border flex flex-col items-center reveal">
-                <div class="mb-4 text-center">
-                    <span class="font-en text-[13px] font-semibold tracking-widest text-brand-main block mb-1">CASE 02: Studio</span>
-                    <h3 class="text-[15px] font-medium tracking-wide text-brand-text">
-                        <span class="ib">LPはもちろん</span>
-                        <span class="ib">投稿やストーリーズにも</span>
-                    </h3>
-                </div>
-                <div class="mb-5 w-full">
-                    <img src="studio-example.png" alt="スタジオ撮影の事例" class="w-full h-auto rounded-[12px]" onerror="this.src='https://placehold.co/400x300/F8F1EB/D49A89?text=Studio+Example'">
-                </div>
-                <div class="content-text text-brand-text text-center">
-                    <p>
-                        <span class="ib whitespace-nowrap">ランディングページにご使用いただいた 一例です</span><br>
-                        <span class="ib">使い回ししやすい余白や構図を考えて撮るため</span>
-                        <span class="ib">日々の発信にもご活用いただいています</span>
-                    </p>
-                </div>
-            </div>
-
-            <div class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border flex flex-col items-center reveal">
-                <div class="mb-4 text-center">
-                    <span class="font-en text-[13px] font-semibold tracking-widest text-brand-main block mb-1">CASE 03: Reel</span>
-                    <h3 class="text-[15px] font-medium tracking-wide text-brand-text">
-                        <span class="ib">届けたリールが共感と集客に繋がる</span>
-                    </h3>
-                </div>
-                <div class="mb-5 w-full">
-                    <img src="result.png" alt="サポート実績" class="w-full h-auto rounded-[12px]" onerror="this.src='https://placehold.co/400x300/F8F1EB/D49A89?text=Support+Result'">
-                </div>
-                <div class="content-text text-brand-text text-center space-y-4">
-                    <p class="font-medium text-[14px] leading-[1.7] text-brand-main">
-                        <span class="ib">コツコツ届けた12本のリールが</span>
-                        <span class="ib">4,000人の共感とワークショップ開催に</span>
-                    </p>
-                    <p>
-                        <span class="ib">お客様の無理のないペースに合わせて</span>
-                        <span class="ib">企画・台本・撮影アドバイスを行う</span>
-                        <span class="ib">伴走サポートの成果事例です</span>
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 波A (アイボリーからベージュへ) -->
-    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-section -mt-1">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-bg">
-            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
-        </svg>
-    </div>
-
-    <!-- MENU：ベージュ -->
-    <section id="menu-section" class="py-20 px-4 bg-brand-section scroll-mt-8 relative z-10">
-        <div class="text-center mb-14 px-2 reveal">
-            <h2 class="font-en text-[18px] tracking-[0.2em] text-brand-main mb-2 font-semibold">MENU</h2>
-            <div class="w-6 h-[1px] bg-brand-main/50 mx-auto mb-4"></div>
-            <p class="text-[16px] font-medium tracking-wider text-brand-text">撮影メニュー</p>
-            <p class="text-[13px] text-brand-light mt-4">
-                <span class="ib">まずは“発信で使える素材”を撮るところから</span>
-            </p>
-        </div>
-
-        <div class="space-y-12 max-w-[340px] mx-auto">
-            <div id="menu1" class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border scroll-mt-12 flex flex-col items-center reveal">
-                <div class="mb-5 pb-5 border-b border-brand-border text-center w-full">
-                    <h3 class="text-[16px] font-medium text-brand-text leading-[1.5] mb-3">iPhone写真素材撮影</h3>
-                    <p class="font-en text-[26px] text-brand-main font-semibold tracking-wide">16,500<span class="text-[12px] text-brand-text ml-0.5 font-serif font-medium">円</span></p>
-                    <div class="mt-3 mb-2">
-                        <p class="text-[12px] font-medium text-brand-main mb-1 tracking-wide">月2名限定</p>
-                        <p class="text-[11px] text-brand-text/80 font-sans leading-[1.6]">
-                            <span class="ib">撮影後のセレクト・レタッチまで丁寧に行うため</span><br>
-                            <span class="ib">毎月の受付人数を限定しています</span>
-                        </p>
-                    </div>
-                    <p class="text-[12px] text-brand-light mt-1 font-sans">所要時間 約1時間</p>
-                </div>
-                <div class="content-text mb-6 text-brand-text text-center space-y-4">
-                    <p>
-                        <span class="ib">投稿やストーリーズに使いやすい写真素材を</span>
-                        <span class="ib">iPhoneで撮影します</span>
-                        <span class="ib">あとから発信に使いやすいよう</span>
-                        <span class="ib">余白や背景を整えながら撮影します</span>
-                    </p>
-                    <p>
-                        <span class="ib">数百枚の中から厳選し</span>
-                        <span class="ib tracking-[-0.02em] whitespace-nowrap">約20枚のレタッチ済みデータとして納品します</span>
-                    </p>
-                </div>
-                
-                <details class="group mb-6 border-t border-brand-border w-full">
-                    <summary class="flex justify-between items-center font-medium cursor-pointer text-[14px] text-brand-main py-4 px-2">
-                        <span class="tracking-wide">撮影に含まれる内容</span>
-                        <span class="accordion-icon text-brand-main leading-none"></span>
-                    </summary>
-                    <div class="content-text pb-4 text-[13px] text-brand-text flex flex-col items-center">
-                        <ul class="space-y-2 inline-block text-left">
-                            <li class="list-item-custom">iPhoneでの写真撮影</li>
-                            <li class="list-item-custom">余白や背景の調整</li>
-                            <li class="list-item-custom">数百枚からの厳選作業</li>
-                            <li class="list-item-custom">約20枚のレタッチ済みデータ納品</li>
-                        </ul>
-                    </div>
-                </details>
-
-                <div class="px-4 w-full max-w-[280px]">
-                    <button onclick="openFormWithPlan('iPhone写真素材撮影')" class="w-full bg-brand-main text-white py-3.5 rounded-full text-[13px] tracking-widest font-medium font-sans hover:bg-opacity-90 transition-colors shadow-sm whitespace-nowrap">
-                        お申し込み
-                    </button>
-                </div>
-            </div>
-
-            <div id="menu2" class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border scroll-mt-12 flex flex-col items-center reveal">
-                <div class="mb-5 pb-5 border-b border-brand-border text-center w-full">
-                    <h3 class="text-[16px] font-medium text-brand-text leading-[1.5] mb-3">iPhone動画素材撮影</h3>
-                    <p class="font-en text-[26px] text-brand-main font-semibold tracking-wide">39,800<span class="text-[12px] text-brand-text ml-0.5 font-serif font-medium">円〜</span></p>
-                    <p class="text-[12px] text-brand-light mt-1 font-sans">所要時間 約2時間</p>
-                </div>
-                <div class="content-text mb-6 text-brand-text text-center space-y-4">
-                    <p>
-                        <span class="ib">リールやストーリーズで使いやすいよう</span>
-                        <span class="ib">iPhoneで動画素材を撮影します</span>
-                        <span class="ib">動きや画角、流れを考え</span>
-                        <span class="ib">編集した時に伝わりやすい素材を設計します</span>
-                    </p>
-                    <p>
-                        <span class="ib">1回の撮影素材を</span>
-                        <span class="ib">様々な発信に使い回しやすい形で撮影します</span>
-                    </p>
-                </div>
-                
-                <details class="group mb-6 border-t border-brand-border w-full">
-                    <summary class="flex justify-between items-center font-medium cursor-pointer text-[14px] text-brand-main py-4 px-2">
-                        <span class="tracking-wide">撮影に含まれる内容</span>
-                        <span class="accordion-icon text-brand-main leading-none"></span>
-                    </summary>
-                    <div class="content-text pb-4 text-[13px] text-brand-text flex flex-col items-center">
-                        <ul class="space-y-2 inline-block text-left">
-                            <li class="list-item-custom">iPhoneでの動画素材撮影</li>
-                            <li class="list-item-custom">動きや流れを考えた素材設計</li>
-                            <li class="list-item-custom">様々な発信への使い回しを想定</li>
-                        </ul>
-                    </div>
-                </details>
-
-                <div class="px-4 w-full max-w-[280px]">
-                    <button onclick="openFormWithPlan('iPhone動画素材撮影')" class="w-full bg-brand-main text-white py-3.5 rounded-full text-[13px] tracking-widest font-medium font-sans hover:bg-opacity-90 transition-colors shadow-sm whitespace-nowrap">
-                        お申し込み
-                    </button>
-                </div>
-            </div>
-
-            <div id="menu3" class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border scroll-mt-12 flex flex-col items-center reveal">
-                <div class="mb-5 pb-5 border-b border-brand-border text-center w-full">
-                    <h3 class="text-[16px] font-medium text-brand-text leading-[1.5] mb-3">iPhone撮り方実践レッスン</h3>
-                    <p class="font-en text-[26px] text-brand-main font-semibold tracking-wide">22,000<span class="text-[12px] text-brand-text ml-0.5 font-serif font-medium">円</span></p>
-                    <p class="text-[12px] text-brand-light mt-1 font-sans">所要時間 約2時間</p>
-                </div>
-                <div class="content-text mb-6 text-brand-text text-center space-y-4">
-                    <p>
-                        <span class="ib">ご自身で使いやすい写真が撮れるよう</span>
-                        <span class="ib">一緒に撮りながらお伝えする</span>
-                        <span class="ib">実践レッスンです</span>
-                    </p>
-                    <p>
-                        <span class="ib">角度や余白の整え方から</span>
-                        <span class="ib">写真アプリでの明るさ・色味調整まで</span>
-                        <span class="ib">あなたの発信内容に合わせて確認します</span>
-                    </p>
-                </div>
-                
-                <details class="group mb-6 border-t border-brand-border w-full">
-                    <summary class="flex justify-between items-center font-medium cursor-pointer text-[14px] text-brand-main py-4 px-2">
-                        <span class="tracking-wide">レッスンに含まれる内容</span>
-                        <span class="accordion-icon text-brand-main leading-none"></span>
-                    </summary>
-                    <div class="content-text pb-4 text-[13px] text-brand-text flex flex-col items-center">
-                        <ul class="space-y-2 inline-block text-left w-full max-w-[240px]">
-                            <li class="list-item-custom">実践形式での写真撮影レッスン</li>
-                            <li class="list-item-custom">角度や余白の整え方のアドバイス</li>
-                            <li class="list-item-custom">明るさ・色味調整レクチャー</li>
-                        </ul>
-                        <div class="mt-4 p-3 bg-brand-section rounded-lg text-[12px] text-brand-light font-sans text-center w-full">
-                            <p>※写真納品・リール編集は含まれません</p>
-                            <p>※Androidは基本操作レクチャー対象外</p>
-                        </div>
-                    </div>
-                </details>
-
-                <div class="px-4 w-full max-w-[280px]">
-                    <button onclick="openFormWithPlan('iPhone撮り方実践レッスン')" class="w-full bg-brand-main text-white py-3.5 rounded-full text-[13px] tracking-widest font-medium font-sans hover:bg-opacity-90 transition-colors shadow-sm whitespace-nowrap">
-                        お申し込み
-                    </button>
-                </div>
-            </div>
-
-            <div id="menu4" class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border scroll-mt-12 flex flex-col items-center reveal">
-                <div class="mb-5 pb-5 border-b border-brand-border text-center w-full">
-                    <h3 class="text-[16px] font-medium text-brand-text leading-[1.5] mb-3">カメラでのスタジオ撮影</h3>
-                    <p class="font-en text-[26px] text-brand-main font-semibold tracking-wide">39,800<span class="text-[12px] text-brand-text ml-0.5 font-serif font-medium">円〜</span></p>
-                    <div class="mt-3 mb-2">
-                        <p class="text-[12px] font-medium text-brand-main mb-1 tracking-wide">月1名限定</p>
-                        <p class="text-[11px] text-brand-text/80 font-sans leading-[1.6]">
-                            <span class="ib">撮影後のセレクト・レタッチまで丁寧に行うため</span><br>
-                            <span class="ib">毎月の受付人数を限定しています</span>
-                        </p>
-                    </div>
-                    <p class="text-[12px] text-brand-light mt-1 font-sans">所要時間 約2時間</p>
-                </div>
-                <div class="content-text mb-6 text-brand-text text-center space-y-4">
-                    <p>
-                        <span class="ib">カメラを使用し、スタジオでしっかりと</span>
-                        <span class="ib">世界観や見え方を整えて撮影します</span>
-                        <span class="ib">告知用素材やLPなど</span>
-                        <span class="ib">きちんとした印象で残したい方向けです</span>
-                    </p>
-                    <p>
-                        <span class="ib">厳選後、1枚ずつ明るさや色味を調整した</span>
-                        <span class="ib">レタッチ済みデータをお渡しします</span>
-                    </p>
-                </div>
-                
-                <details class="group mb-6 border-t border-brand-border w-full">
-                    <summary class="flex justify-between items-center font-medium cursor-pointer text-[14px] text-brand-main py-4 px-2">
-                        <span class="tracking-wide">撮影に含まれる内容</span>
-                        <span class="accordion-icon text-brand-main leading-none"></span>
-                    </summary>
-                    <div class="content-text pb-4 text-[13px] text-brand-text flex flex-col items-center">
-                        <ul class="space-y-2 inline-block text-left w-full max-w-[240px]">
-                            <li class="list-item-custom">カメラを使用したスタジオ撮影</li>
-                            <li class="list-item-custom">世界観や見え方の調整</li>
-                            <li class="list-item-custom">レタッチ済みデータ納品</li>
-                        </ul>
-                        <p class="mt-4 text-[12px] p-3 bg-brand-section rounded-lg text-brand-light font-sans w-full text-center">※スタジオ代は別途必要となります</p>
-                    </div>
-                </details>
-
-                <div class="px-4 w-full max-w-[280px]">
-                    <button onclick="openFormWithPlan('スタジオ撮影')" class="w-full bg-brand-main text-white py-3.5 rounded-full text-[13px] tracking-widest font-medium font-sans hover:bg-opacity-90 transition-colors shadow-sm whitespace-nowrap">
-                        お申し込み
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 波B (ベージュからアイボリーへ) -->
-    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-bg -mt-1">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-section scale-x-[-1]">
-            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
-        </svg>
-    </div>
-
-    <!-- FLOW・撮影場所：アイボリー -->
-    <section id="flow-section" class="py-20 px-4 bg-brand-bg scroll-mt-8 relative z-10">
-        
-        <div id="flow-in-menu" class="mb-16">
-            <div class="text-center mb-14 reveal">
-                <h2 class="font-en text-[18px] tracking-[0.2em] text-brand-main mb-2 font-semibold">FLOW</h2>
-                <div class="w-6 h-[1px] bg-brand-main/50 mx-auto mb-4"></div>
-                <p class="text-[13px] text-brand-text">
-                    <span class="ib">お問い合わせから納品までの流れ</span>
-                </p>
-            </div>
-
-            <div class="max-w-[340px] mx-auto space-y-3">
-                <!-- Step 1 -->
-                <div class="flex items-center reveal">
-                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
-                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">01</span>
-                    </div>
-                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
-                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">お問い合わせ</h3>
-                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
-                            <span class="ib">下部フォームまたはDMよりご連絡ください</span>
-                        </p>
-                    </div>
-                </div>
-                
-                <div class="flex justify-center py-1 reveal">
-                    <i data-lucide="chevron-down" class="w-4 h-4 text-brand-light/30"></i>
-                </div>
-
-                <!-- Step 2 -->
-                <div class="flex items-center reveal">
-                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
-                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">02</span>
-                    </div>
-                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
-                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">日程調整・ヒアリング</h3>
-                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
-                            <span class="block">候補日と場所をお知らせいただき</span>
-                            <span class="block">内容をすり合わせます</span>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="flex justify-center py-1 reveal">
-                    <i data-lucide="chevron-down" class="w-4 h-4 text-brand-light/30"></i>
-                </div>
-
-                <!-- Step 3 -->
-                <div class="flex items-center reveal">
-                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
-                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">03</span>
-                    </div>
-                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
-                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">お支払い（事前決済）</h3>
-                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
-                            <span class="ib">指定口座へのお振込みをお願いいたします</span>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="flex justify-center py-1 reveal">
-                    <i data-lucide="chevron-down" class="w-4 h-4 text-brand-light/30"></i>
-                </div>
-
-                <!-- Step 4 -->
-                <div class="flex items-center reveal">
-                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
-                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">04</span>
-                    </div>
-                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
-                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">撮影・レッスン当日</h3>
-                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
-                            <span class="ib">リラックスした雰囲気で楽しく進めます</span>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="flex justify-center py-1 reveal">
-                    <i data-lucide="chevron-down" class="w-4 h-4 text-brand-light/30"></i>
-                </div>
-
-                <!-- Step 5 -->
-                <div class="flex items-center reveal">
-                    <div class="w-12 h-12 rounded-full bg-brand-main flex items-center justify-center shrink-0 z-10 shadow-sm relative mr-[-16px]">
-                        <span class="font-en text-[20px] text-white font-semibold italic pr-0.5">05</span>
-                    </div>
-                    <div class="flex-1 bg-brand-yellow rounded-r-full py-4 pr-6 pl-8 text-left">
-                        <h3 class="text-[14px] font-medium text-brand-main tracking-wide">データ納品</h3>
-                        <p class="text-[11px] font-sans text-brand-text mt-1 leading-relaxed">
-                            <span class="block">編集後、ギガファイル便にてお渡しします</span>
-                            <span class="block">（約3日〜1週間）</span>
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="max-w-[340px] mx-auto reveal">
-            <div class="bg-white rounded-[16px] p-6 border border-brand-border flex flex-col items-center text-center shadow-sm">
-                <h3 class="text-[15px] font-medium text-brand-main mb-4 flex items-center gap-2">
-                    <i data-lucide="map-pin" class="w-4 h-4"></i>撮影・レッスンの場所について
-                </h3>
-                <div class="content-text text-[13px] text-brand-text space-y-3">
-                    <p>
-                        <span class="ib">場所はお客様にてご指定をお願いしております</span><br>
-                        <span class="ib text-[12px] text-brand-light">（カフェ、ご自宅、レンタルスペースなど）</span>
-                    </p>
-                    <div class="w-[80%] h-[1px] bg-brand-border mx-auto my-3"></div>
-                    <p>
-                        <span class="ib">福岡市内は交通費無料でお伺いいたします</span><br>
-                        <span class="ib text-[12px] font-sans text-brand-text/90 mt-2">※市外・県外の場合は<br>別途交通費をご相談させてください</span>
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 波A (アイボリーからベージュへ) -->
-    <div class="w-full overflow-hidden leading-none relative z-10 bg-brand-section -mt-1">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-12 sm:h-16 fill-brand-bg">
-            <path d="M0,60 C320,110 600,10 1000,50 C1250,70 1350,60 1440,40 L1440,0 L0,0 Z"></path>
-        </svg>
-    </div>
-
     <!-- その他メニュー：ベージュ -->
     <section id="menu-other" class="py-20 px-4 bg-brand-section scroll-mt-8 relative z-10">
         <div class="text-center mb-10 px-2 reveal">
             <h3 class="text-[15px] font-medium tracking-wide text-brand-text">リール・その他のサポート</h3>
+<p class="k-incl">表示価格はすべて税込です</p>
         </div>
         
         <div class="space-y-6 max-w-[340px] mx-auto">
@@ -794,37 +942,9 @@
                 </p>
             </div>
 
-            <div class="bg-white rounded-[16px] p-6 shadow-sm border border-brand-border flex flex-col items-center text-center reveal delay-100">
-                <div class="flex flex-col items-center justify-center gap-2 mb-4 w-full">
-                    <span class="text-[11px] bg-brand-light/20 text-brand-text px-2.5 py-1 rounded-full font-medium font-sans tracking-widest shrink-0">満席</span>
-                    <h4 class="text-[15px] font-medium text-brand-text">ショート動画編集</h4>
-                </div>
-                <p class="font-en font-semibold text-[18px] text-brand-main mb-3">1本 4,500円〜</p>
-                <p class="content-text text-[13px] text-brand-text space-y-2">
-                <span class="ib">いただいた素材をもとに発信目的に合わせ</span>
-                <span class="ib">カットやテロップ挿入を行います</span><br>
-                <span class="ib text-[12px] font-sans">※現在新規受付停止中</span><br>
-                <span class="ib text-[12px] font-sans">※動画の長さや編集内容により料金が異なります</span>
-            </p>
-        </div>
+            <p class="content-text text-[13px] text-brand-text text-center"><span class="ib">カットとテロップだけのリール編集は、</span><span class="ib">単体ではお受けしていません</span></p>
 
-        <div class="bg-white rounded-[16px] p-6 shadow-sm mt-8 border border-brand-border flex flex-col items-center text-center reveal delay-200">
-                <h4 class="text-[15px] font-medium mb-4 text-brand-text">少人数セミナー・動画編集個別指導</h4>
-                <div class="content-text text-[13.5px] mb-6 text-brand-text space-y-4">
-                    <p>
-                        <span class="ib">スマホ写真やリール素材の撮り方セミナー</span>
-                        <span class="ib">マンツーマンでの動画編集指導も承ります</span>
-                    </p>
-                    <p class="text-[12px] font-sans text-brand-text text-center">
-                        <span class="ib">※チケット制など詳細はお問い合わせください</span>
-                    </p>
-                </div>
-                <div class="px-2 w-full max-w-[280px]">
-                    <button onclick="openFormWithPlan('その他・ご相談')" class="w-full bg-brand-main text-white py-3 rounded-full text-[13px] font-medium tracking-widest font-sans hover:bg-brand-main/90 transition-colors shadow-sm whitespace-nowrap">
-                        ご相談・お問い合わせ
-                    </button>
-                </div>
-            </div>
+<div class="text-center"><a class="k-jump" href="#lessons"><i data-lucide="book-open"></i>撮影・編集のレッスンを見る</a></div>
         </div>
     </section>
 
@@ -860,7 +980,7 @@
             <div class="space-y-4 max-w-[280px] mx-auto font-sans">
                 <button onclick="openFormWithPlan('')" class="w-full flex items-center justify-center gap-2 bg-brand-main text-white px-8 py-3.5 rounded-full text-[14px] tracking-widest hover:bg-opacity-90 transition-shadow shadow-sm font-medium whitespace-nowrap">
                     <i data-lucide="mail" class="w-4 h-4 shrink-0"></i>
-                    <span>お申し込み</span>
+                    <span>ご相談・お申し込み</span>
                 </button>
                 
                 <a href="https://www.instagram.com/kara_photo.douga/" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 bg-white border border-brand-border text-brand-text px-8 py-3.5 rounded-full text-[13px] tracking-widest hover:bg-brand-section transition-colors font-medium whitespace-nowrap">
@@ -892,15 +1012,15 @@
     </footer>
 
     <!-- 申し込みフォームモーダル -->
-    <div id="formModal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4">
+    <div id="formModal" role="dialog" aria-modal="true" aria-label="ご相談・お申し込み" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4">
         <div id="formOverlayBtn" class="absolute inset-0 bg-brand-text/40 backdrop-blur-sm transition-opacity"></div>
         
         <div class="relative bg-white rounded-[20px] shadow-xl w-full max-w-md max-h-[90vh] flex flex-col overflow-hidden animate-[fadeIn_0.3s_ease-out]">
             <div class="px-6 py-5 border-b border-brand-border flex justify-between items-center bg-brand-bg">
                 <h3 class="font-medium text-brand-text tracking-wide text-[15px] flex items-center gap-2">
-                    <i data-lucide="mail" class="w-4 h-4 text-brand-main"></i>お申し込み
+                    <i data-lucide="mail" class="w-4 h-4 text-brand-main"></i>ご相談・お申し込み
                 </h3>
-                <button id="closeFormBtn" class="text-brand-light hover:text-brand-main transition-colors p-1">
+                <button id="closeFormBtn" aria-label="閉じる" class="text-brand-light hover:text-brand-main transition-colors p-1">
                     <i data-lucide="x" class="w-5 h-5 stroke-[1.5]"></i>
                 </button>
             </div>
@@ -921,11 +1041,11 @@
                         <label for="entryPlan" class="block text-[12px] font-medium text-brand-text mb-1.5">お問い合わせ内容 <span class="text-brand-main">*</span></label>
                         <select id="entryPlan" required class="w-full border border-brand-border rounded-lg px-4 py-2.5 text-[14px] text-brand-text focus:outline-none focus:border-brand-main focus:ring-1 focus:ring-brand-main/50 bg-[#FCFDFD] appearance-none cursor-pointer">
                             <option value="" disabled selected>選択してください</option>
-                            <option value="iPhone写真素材撮影">投稿に使える iPhone写真素材撮影</option>
-                            <option value="iPhone動画素材撮影">リールに使える iPhone動画素材撮影</option>
-                            <option value="iPhone撮り方レッスン">用途に合わせた iPhone撮り方レッスン</option>
-                            <option value="スタジオ撮影">カメラでの スタジオ撮影</option>
-                            <option value="その他・ご相談">セミナー・個別指導・その他ご相談</option>
+<optgroup label="撮影と投稿制作のセット"><option value="撮影3時間以内＋リール4本">撮影＋リール4本</option><option value="撮影2時間以内＋投稿5本">撮影＋投稿5本</option><option value="撮影と投稿制作のご相談">撮影と投稿制作のご相談</option></optgroup>
+<optgroup label="動画編集"><option value="商品・サービスのPR動画">商品・サービスのPR動画</option><option value="店頭・館内のご案内動画">店頭・館内のご案内動画</option></optgroup>
+<optgroup label="撮影・編集を学ぶ"><option value="スマホ撮影グループ講座">グループ撮影講座</option><option value="リール編集レッスン（個別）">個別編集レッスン</option>                            <option value="iPhone撮り方レッスン">iPhone撮り方レッスン</option></optgroup>
+<optgroup label="単発撮影"><option value="レンタルルームでの写真撮影">レンタルルーム撮影</option><option value="リール用の動画撮影">リール用の動画撮影</option><option value="iPhoneでの写真撮影">iPhoneでの写真撮影</option></optgroup>
+                            <option value="その他・ご相談">その他のご相談</option>
                         </select>
                     </div>
 
@@ -936,13 +1056,13 @@
 
                     <div class="pt-2">
                         <button type="submit" class="w-full bg-brand-main text-white py-3.5 rounded-full text-[14px] tracking-widest font-medium hover:bg-opacity-90 transition-shadow shadow-sm flex items-center justify-center gap-2 whitespace-nowrap">
-                            <i data-lucide="send" class="w-4 h-4"></i> メールアプリを起動して送信
+                            <i data-lucide="send" class="w-4 h-4"></i> メールの下書きを開く
                         </button>
                     </div>
                 </form>
                 <div class="mt-5 p-4 bg-brand-section rounded-lg text-center border border-brand-border/50">
                     <p class="text-[11px] text-brand-text/80 leading-[1.7] break-keep">
-                        ※送信ボタンを押すと、お使いの端末の<br>
+                        ※上のボタンを押すと、お使いの端末の<br>
                         <strong class="text-brand-text">メールアプリ</strong>が自動で立ち上がります<br>
                         内容をご確認の上、そのまま送信をお願いいたします
                     </p>
@@ -953,7 +1073,7 @@
 
     <!-- スクリプト -->
     <script>
-        lucide.createIcons();
+        if(window.lucide)lucide.createIcons();
 
         const menuBtn = document.getElementById('menuBtn');
         const mobileMenu = document.getElementById('mobileMenu');
@@ -963,6 +1083,7 @@
         const iconClose = document.getElementById('icon-close');
 
         function openMenu() {
+mobileMenu.inert=false; menuBtn.setAttribute('aria-expanded','true');
             menuOverlay.classList.remove('hidden');
             mobileMenu.classList.remove('opacity-0', 'scale-95', 'pointer-events-none');
             mobileMenu.classList.add('opacity-100', 'scale-100', 'pointer-events-auto');
@@ -971,6 +1092,7 @@
         }
 
         function closeMenu() {
+mobileMenu.inert=true; menuBtn.setAttribute('aria-expanded','false');
             menuOverlay.classList.add('hidden');
             mobileMenu.classList.remove('opacity-100', 'scale-100', 'pointer-events-auto');
             mobileMenu.classList.add('opacity-0', 'scale-95', 'pointer-events-none');
@@ -990,27 +1112,15 @@
         const closeFormBtn = document.getElementById('closeFormBtn');
         const formOverlayBtn = document.getElementById('formOverlayBtn');
 
-        function openFormWithPlan(planValue) {
-            const select = document.getElementById('entryPlan');
-            if(planValue) {
-                for(let i=0; i<select.options.length; i++) {
-                    if(select.options[i].value === planValue) {
-                        select.selectedIndex = i;
-                        break;
-                    }
-                }
-            } else {
-                select.selectedIndex = 0;
-            }
-            formModal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeForm() {
-            formModal.classList.add('hidden');
-            document.body.style.overflow = '';
-        }
-
+const formHints={"撮影3時間以内＋リール4本":"会社・店舗名、撮影場所、希望時期、リールで伝えたいことなど","撮影2時間以内＋投稿5本":"会社・店舗名、撮影場所、希望時期、投稿の形式や内容など","商品・サービスのPR動画":"紹介したい商品やサービス、届けたい相手、お手持ちの写真や動画についてなど","店頭・館内のご案内動画":"上映する場所、画面の向き、動画の長さ、指定の納品形式など","スマホ撮影グループ講座":"参加人数、ご希望の日時と場所、撮りたいものなど。6名以上の開催もご相談ください。","リール編集レッスン（個別）":"お使いの端末、編集アプリ、今つまずいていることなど","レンタルルームでの写真撮影":"写真の用途、撮影したい場面、レンタルルームの場所、ご希望の日程など","リール用の動画撮影":"撮りたい場面や撮影場所、ご希望の日程など","iPhoneでの写真撮影":"写真の使い道や撮影場所、ご希望の日程など","撮影と投稿制作のご相談":"会社・店舗名、発信したい内容、撮影場所やご希望の時期など、決まっている範囲でお聞かせください。"};
+const planSelect=document.getElementById('entryPlan'), memo=document.getElementById('entryComment');
+const defaultHint=memo.placeholder;let opener;
+function updateHint(){memo.placeholder=formHints[planSelect.value]||defaultHint;}
+planSelect.addEventListener('change',updateHint);
+function openFormWithPlan(key){opener=document.activeElement;planSelect.value=key||'';updateHint();formModal.classList.remove('hidden');document.body.style.overflow='hidden';closeFormBtn.focus({preventScroll:true});}
+function closeForm(){formModal.classList.add('hidden');document.body.style.overflow='';if(opener)opener.focus({preventScroll:true});}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!formModal.classList.contains('hidden'))closeForm();else if(!mobileMenu.inert){closeMenu();menuBtn.focus();}}
+if(e.key==='Tab'&&!formModal.classList.contains('hidden')){const last=formModal.querySelector('button[type=submit]');if(e.shiftKey&&document.activeElement===closeFormBtn){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();closeFormBtn.focus();}}});
         closeFormBtn.addEventListener('click', closeForm);
         formOverlayBtn.addEventListener('click', closeForm);
 
@@ -1022,13 +1132,11 @@
             const comment = document.getElementById('entryComment').value;
 
             const toEmail = "a2kara12@gmail.com";
-            const subject = "【お申し込み】" + plan + " - " + name + "様";
-            let body = "以下の内容でお申し込みを受け付けました\n\n";
+            const subject = "【ご相談・お申し込み】" + plan + " - " + name + "様";
+            let body = "以下の内容についてご連絡します。\n\n";
             body += "【お名前】\n" + name + " (" + kana + ")\n\n";
             body += "【内容】\n" + plan + "\n\n";
             body += "【フリーコメント】\n" + (comment ? comment : "なし") + "\n\n";
-            body += "--------------------------------------\n";
-            body += "※このまま送信ボタンを押してください";
 
             const mailtoLink = `mailto:${toEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
             const a = document.createElement('a');
@@ -1043,6 +1151,7 @@
         // スクロールアニメーションの監視設定
         document.addEventListener("DOMContentLoaded", function() {
             const reveals = document.querySelectorAll(".reveal");
+if(!window.IntersectionObserver){reveals.forEach(el=>el.classList.add('active'));return;}
             const revealOptions = {
                 threshold: 0.15,
                 rootMargin: "0px 0px -50px 0px"
